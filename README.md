@@ -1,7 +1,15 @@
 # predictions
 
-A little ledger of my predictions, mostly about agents and office work. Each
-entry lays out the general concept, with a date so it can be checked later.
+I just wanted to make a lowkey public github so I had some proof of what
+things I predicted. Maybe not so much the straight code, but the general
+concepts laid out, so I can point later and say "I predicted this"... having
+proof might be useful sometimes.
+
+Not literally handing over the code for everyone else, with any of these
+minor edges they may be providing me, but just a little ledger with some
+predictions. Since GitHub has historic time and date tags, it's just maybe
+useful someday in the distant future. I get that vibe, maybe I'm totally off,
+but I can't think of much harm...
 
 Each prediction is one dated file in [predictions/](predictions/). When one
 turns out right or wrong, a dated note gets added under it.

@@ -6,8 +6,8 @@ he can point back at an entry later.
 
 ## Layout
 
-* `README.md` - one paragraph on what the repo is, then the table of
-  predictions (date, title link, status).
+* `README.md` - Matthew's own intro (his words, leave them as they are),
+  then the table of predictions (date, title link, status).
 * `predictions/YYYY-MM-DD-short-title.md` - one prediction per file.
 
 ## Adding a prediction

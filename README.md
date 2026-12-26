@@ -21,3 +21,4 @@ turns out right or wrong, a dated note gets added under it.
 |2026-12-23|[Memories become scripts](predictions/2026-12-23-memories-become-scripts.md)|open|
 |2026-12-26|[The system holds the wait](predictions/2026-12-26-the-system-holds-the-wait.md)|open|
 |2026-12-26|[Questions go to the person who knows](predictions/2026-12-26-questions-go-to-the-person-who-knows.md)|open|
+|2026-12-26|[Pointing replaces describing](predictions/2026-12-26-pointing-replaces-describing.md)|open|

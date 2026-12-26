@@ -19,3 +19,4 @@ turns out right or wrong, a dated note gets added under it.
 |2026-12-23|[Three prompts, one room](predictions/2026-12-23-three-prompts-one-room.md)|open|
 |2026-12-23|[Each model has its fallacies](predictions/2026-12-23-each-model-has-its-fallacies.md)|open|
 |2026-12-23|[Memories become scripts](predictions/2026-12-23-memories-become-scripts.md)|open|
+|2026-12-26|[The system holds the wait](predictions/2026-12-26-the-system-holds-the-wait.md)|open|

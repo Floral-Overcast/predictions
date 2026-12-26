@@ -1,0 +1,40 @@
+name: wayback
+
+# Saves each push to the Wayback Machine, so the dates have an outside witness.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Save to the Wayback Machine
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          repo="https://github.com/$GITHUB_REPOSITORY"
+          raw="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA"
+          # A push saves the files it changed; a manual run saves every file.
+          if [ "$GITHUB_EVENT_NAME" = push ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            files=$(git diff --name-only --diff-filter=AM "$BEFORE" "$GITHUB_SHA" -- '*.md')
+          else
+            files=$(git ls-files '*.md')
+          fi
+          urls="$repo $repo/commit/$GITHUB_SHA"
+          for f in $files; do urls="$urls $raw/$f"; done
+          fail=0
+          for u in $urls; do
+            code=$(curl -sS -o /dev/null -m 180 -L -w '%{http_code}' "https://web.archive.org/save/$u" || true)
+            echo "$code $u"
+            [ "$code" = 200 ] || fail=1
+            sleep 10
+          done
+          exit $fail

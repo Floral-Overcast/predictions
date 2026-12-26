@@ -18,9 +18,12 @@ The person gives the agent an instruction along the lines of:
 
 The agent looks back over its own sessions for the times the person's
 solution was better than its own, and for the issues it ran into that the
-person never saw. From those it builds small snippets of memory or scripts
+person never saw. From those it builds scripts
 that sit around the prompts, so the next session in that environment goes
-more smoothly. The mitigation is just a wrapper around the prompt.
+more smoothly. The mitigation is just a wrapper around the prompt or a wrapper around it's 
+behavior, so tokens aren't used and it doesn't have to notice.
+
+
 
 ## Why I think this
 

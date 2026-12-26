@@ -9,6 +9,8 @@ he can point back at an entry later.
 * `README.md` - Matthew's own intro (his words, leave them as they are),
   then the table of predictions (date, title link, status).
 * `predictions/YYYY-MM-DD-short-title.md` - one prediction per file.
+  Matthew also edits these on github.com; pull before editing and keep his
+  wording.
 
 ## Adding a prediction
 
@@ -25,6 +27,15 @@ he can point back at an entry later.
 The original text stays as written. Add a dated section at the bottom of the
 file (`## 2027-06-01 check`) saying what happened, and change the status in
 the file and in the README table to `right`, `wrong`, or `partly`.
+
+## Wayback Machine
+
+`.github/workflows/wayback.yml` runs on every push to `main` and saves the
+repo page, the commit page, and the raw text of each changed `.md` file (at
+that commit) to the Wayback Machine. A manual run from the Actions tab saves
+every `.md` file. A failed save turns the run red; re-run it from the Actions
+tab. Snapshots are listed at
+`https://web.archive.org/web/*/github.com/Floral-Overcast/predictions*`.
 
 ## History
 
